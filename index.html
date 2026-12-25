@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tinexus OS APT Repository</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131822;
+      --surface-2: #0f141d;
+      --border: #232b3a;
+      --text: #e6ecf5;
+      --muted: #8f9bb3;
+      --accent: #4c9aff;
+      --accent-soft: rgba(76, 154, 255, 0.14);
+      --green: #3fb978;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at 20% 0%, #131c2e 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+    header {
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(76, 154, 255, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(28px, 4vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin: 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 0 0 14px;
+    }
+    .suites {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+    }
+    .suite {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .suite-name {
+      font-family: var(--mono);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      display: inline-block;
+    }
+    .dot.testing { background: var(--accent); }
+    .suite p {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 6px 0 0;
+    }
+    .kv {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 8px 14px;
+      font-size: 14px;
+      align-items: baseline;
+    }
+    .k { color: var(--muted); }
+    .v {
+      font-family: var(--mono);
+      font-size: 13px;
+      word-break: break-word;
+    }
+    pre {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      overflow-x: auto;
+      font-family: var(--mono);
+      font-size: 12.5px;
+      line-height: 1.6;
+      color: #d6e0f0;
+      margin: 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--accent-soft);
+      border: 1px solid rgba(76, 154, 255, 0.4);
+      border-radius: 8px;
+    }
+    .btn:hover {
+      background: rgba(76, 154, 255, 0.22);
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">APT Archive</span>
+      <h1>Tinexus OS APT Repository</h1>
+      <p class="subtitle">GPG-signed Debian packages for Tinexus OS over HTTPS.</p>
+    </header>
+
+    <section class="card">
+      <h2>Suites</h2>
+      <div class="suites">
+        <div class="suite">
+          <div class="suite-name"><span class="dot"></span>stable</div>
+          <p>Production releases for end users. Default in Tinexus ISOs.</p>
+        </div>
+        <div class="suite">
+          <div class="suite-name"><span class="dot testing"></span>testing</div>
+          <p>Pre-release builds validated before promotion to stable.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Archive Signing Key</h2>
+      <div class="kv">
+        <span class="k">Fingerprint</span>
+        <span class="v">1037 20E5 21A2 AB0B 579E &nbsp;6D5D 6CD4 D215 C251 00DF</span>
+        <span class="k">Identity</span>
+        <span class="v">Tinexus OS Archive Signing Key &lt;tinexuscore@gmail.com&gt;</span>
+        <span class="k">Algorithm</span>
+        <span class="v">RSA 4096 &middot; expires 2028-12-24</span>
+        <span class="k">Architecture</span>
+        <span class="v">amd64</span>
+      </div>
+      <a class="btn" href="/tinexus-archive-keyring.gpg">Download Public Key (.gpg)</a>
+    </section>
+
+    <section class="card">
+      <h2>Quick Setup</h2>
+      <pre>sudo curl -fsSL https://apt.tinexus.in/tinexus-archive-keyring.gpg   -o /usr/share/keyrings/tinexus-archive-keyring.gpg
+
+gpg --show-keys --with-fingerprint /usr/share/keyrings/tinexus-archive-keyring.gpg
+# Verify fingerprint: 1037 20E5 21A2 AB0B 579E  6D5D 6CD4 D215 C251 00DF
+
+sudo tee /etc/apt/sources.list.d/tinexus.sources &gt;/dev/null &lt;&lt;'EOF'
+Types: deb
+URIs: https://apt.tinexus.in/
+Suites: stable
+Components: main
+Architectures: amd64
+Signed-By: /usr/share/keyrings/tinexus-archive-keyring.gpg
+EOF
+
+sudo apt update</pre>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Tinexus OS</span>
+      <span>
+        <a href="https://tinexus.in">tinexus.in</a> &middot;
+        <a href="https://github.com/itzabhishekgour/tinexus-apt">GitHub</a>
+      </span>
+    </footer>
+  </main>
+</body>
+</html>
