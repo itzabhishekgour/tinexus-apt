@@ -2,19 +2,19 @@ Origin: Tinexus
 Label: Tinexus OS
 Suite: testing
 Codename: testing
-Date: Tue, 29 Dec 2026 14:06:02 GMT
+Date: Tue, 29 Dec 2026 18:22:38 GMT
 Architectures: amd64
 Components: main
 Description: Tinexus OS testing APT Repository
 MD5Sum:
- e6694b4ef06ea0089bc386da8120a84b            11953 main/binary-amd64/Packages
- 8dd402476e9fc0274d57192957b6dd2c             3530 main/binary-amd64/Packages.gz
+ 5cdfc46f7150a845b81bf82dd442d49f            17940 main/binary-amd64/Packages
+ 86cad8b1d0ed9e3352abdb473d14ebfa             4527 main/binary-amd64/Packages.gz
 SHA1:
- 88f52686e2675b293484f247ba2fdcbffadef8b7            11953 main/binary-amd64/Packages
- 45b70f603a04b712f6bf02f4fe94da3f737dc56f             3530 main/binary-amd64/Packages.gz
+ b32622bcfa3675919e3d28381159aec9761ffe12            17940 main/binary-amd64/Packages
+ e42e5a67937bc19735e5c4c4c4e96a8ab1648eae             4527 main/binary-amd64/Packages.gz
 SHA256:
- ba53caefdb2f2c7af7da0096e7e3cd200b16dc4377b11cb62af077fc462e73e2            11953 main/binary-amd64/Packages
- 2cccf34997bb91988cd08d0117de0bbf32d035ae4e2100afb603550c3ef4e012             3530 main/binary-amd64/Packages.gz
+ 5aaec837b3d0a33ee626fd9e2d66413545f78d728e6fb45804b53cc58b25ad7e            17940 main/binary-amd64/Packages
+ 2a9301a62adb8d1cb65fd1ce839992b935ef12ca175dea59800fc0a74464382d             4527 main/binary-amd64/Packages.gz
 SHA512:
- 2a59d56cb56ad85b7dcd4c3f80d709919c0ef7a38d38d727882928cae9a2deb9c7a9e4d65af0ac999779458d8f2ac5c267214d4f2c035669c982a07c3d327cb7            11953 main/binary-amd64/Packages
- 354aecb7ba6919ec5010fd617d054b93bb18e41129d6172881c78cb06cc94e547d65627d7fd44c49c0b1b92627995cf5004f7e6472b38e3f14d3e05d404890fd             3530 main/binary-amd64/Packages.gz
+ e96eab13e66c78d72dcc34a63d672052d77b4c87f0139e623df8d53e1eadbf44302178e365daaa6aaf8d2021a57c0a6563a80d73516c5a001007b3254c5bfcbf            17940 main/binary-amd64/Packages
+ 9bb53c2067c3d1bb09f8912e638132a9f6a56658430b6f5162ebd42c0f67a988e214d1ffe43ef9c9d49c452d837614ab269b7f9b20c13df05526d202f983a23c             4527 main/binary-amd64/Packages.gz
