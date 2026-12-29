@@ -5,35 +5,35 @@ Origin: Tinexus
 Label: Tinexus OS
 Suite: testing
 Codename: testing
-Date: Tue, 29 Dec 2026 11:56:35 GMT
+Date: Tue, 29 Dec 2026 14:06:02 GMT
 Architectures: amd64
 Components: main
 Description: Tinexus OS testing APT Repository
 MD5Sum:
- 38848d184345bc037a8bf89d747a885a             5966 main/binary-amd64/Packages
- 0e1b3fe4709135938b0462944b16caf7             2500 main/binary-amd64/Packages.gz
+ e6694b4ef06ea0089bc386da8120a84b            11953 main/binary-amd64/Packages
+ 8dd402476e9fc0274d57192957b6dd2c             3530 main/binary-amd64/Packages.gz
 SHA1:
- fea37609198bec27696a9bfd08e050e1ecb8efa7             5966 main/binary-amd64/Packages
- a656b6961b61f023d56c3a006540f053b8478c90             2500 main/binary-amd64/Packages.gz
+ 88f52686e2675b293484f247ba2fdcbffadef8b7            11953 main/binary-amd64/Packages
+ 45b70f603a04b712f6bf02f4fe94da3f737dc56f             3530 main/binary-amd64/Packages.gz
 SHA256:
- ef293f45c6d83eb97b240da2f624a939b31d0fd11819cf341f1dcb8ae3a4e270             5966 main/binary-amd64/Packages
- a9c2904af59a4d728e07ab55c6c8afb0c65d2a7b1179cdc0769160889e74da6f             2500 main/binary-amd64/Packages.gz
+ ba53caefdb2f2c7af7da0096e7e3cd200b16dc4377b11cb62af077fc462e73e2            11953 main/binary-amd64/Packages
+ 2cccf34997bb91988cd08d0117de0bbf32d035ae4e2100afb603550c3ef4e012             3530 main/binary-amd64/Packages.gz
 SHA512:
- f366c8922cbcd39a27bb21ae4493d092116cdb0b993e195f3d6c9980b7576e80d4f8452d390dee9654eefc411ed88a3a3835b7324a759f1d6c74a6a3f29d23af             5966 main/binary-amd64/Packages
- c4b17c539dbca04b372455ac6595f9c96d9911e6cf6b4f80b753059a9f26ec502b31cee79eaa0ef557723e9abe7e9bbcaa00c5f97e802c4b9768390e6b14917b             2500 main/binary-amd64/Packages.gz
+ 2a59d56cb56ad85b7dcd4c3f80d709919c0ef7a38d38d727882928cae9a2deb9c7a9e4d65af0ac999779458d8f2ac5c267214d4f2c035669c982a07c3d327cb7            11953 main/binary-amd64/Packages
+ 354aecb7ba6919ec5010fd617d054b93bb18e41129d6172881c78cb06cc94e547d65627d7fd44c49c0b1b92627995cf5004f7e6472b38e3f14d3e05d404890fd             3530 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCAAdFiEEEDcg5SGiqwtXnm1dbNTSFcJRAN8FAmszn/MACgkQbNTSFcJR
-AN+pFhAAr62LqGXD/ICrtzIIoNu8p+wBesy4z0bW1wzXkVLxGLN8p+GuIJsK691Y
-zlmu+QiR7uOux1sS8CdyVkF3fiUNqH6r6bsJWr3gZPL3/Fu13wEyk8HKiF9jvPCR
-HwJAJjQPVFUfE1CedF6yWH2TS4z154poE67vtP0MHB4HiX5InX/xv5LmScQhYg+d
-Zv53s8yiJSp0IO5QGywYUERN21IuasVh3oG7vnn5jFR8Mg2dDpobALjAcCl6Tvvx
-ltEuIUGkDHXdl6QKwoDnEHo1iay5SUew3FXqRnfnru7s9ZVAppZ5FL5EVLSkLX3m
-hDTUWyoXVb6KM/aA33NvtldaoeausksZju6qK7PqkuSvy1XGTxoI8MAWR9FXRO92
-detsmtM8VQPSzsr5MaHmX35iXBVGtCoenui5b9pnsd3mn0auCGNuVgyEAN71VlOb
-1qoSfpHtxzzVgAO3qBkvwSXnajojxuBed4zCdkaqgCtG2uhiGbcG+sBEpuzqF8wd
-YflNO29W8FTBuUPEY0YeeRX8aUD9xMpBBevk4ppjDuId+dLGNBrt4j2ac3+3Ry3s
-yY7mCns6Tl+RAS2LwSCmuM8FQxYFrA05nRdn1tepC38vYi2dFIDsWWrXBMWqgz6t
-rjNwhsbJ+zGJcDKzwo6Qx1ClWlP/h9paiZA+Pcx1ejfuxK/2hI4=
-=BHLB
+iQIzBAEBCAAdFiEEEDcg5SGiqwtXnm1dbNTSFcJRAN8FAmszvkoACgkQbNTSFcJR
+AN99tA//fjowZq4Pq4ri4lYzF2uIngpAxZobI1iTEqBwkbKzY3IlDPCZ5dK8Hfdn
+HI4cxfiG5SGdVbhTxQJNCi2f4xSVDoH8xD2Bydu7MErzTJBeEubEVzBnOGCUVh2z
+NmM2IRxKdUYDt/kqVSl5Xi59bDgGE6hNxHoZZb8Pbd7GaZ00NOnA3wK57we13LcU
++sCDORqWyuTBC+k55eyMRkZSL1BkBreiV0KEVevzEfxHlOhI+LUWPqEFV/GegvA/
+8jdRm1yZ1WKo1ytqbrQX+H5C6WTv+/tgTWm7gatCLB4xr6ArzEAix1IhIpZP7qGe
+vDE5vb5wIXX+9tnjkbDsgSWynTprgDP/Whwxhh5sdux4QV+ZAWxmT6dhscgtvpaR
+k0MKwqijhy+q6xWTvMUdvr6MI/T4GwcqLb0XK/gF/XyhtgbEfNx6YVH/7QSp/sRz
+kRyt9oxMTb1fNkhwdyVCOpLmnrHB1U3P+Ghm2dUI6reX/mkseT+ay2EdjukO6Vfa
+oKr0gZKOO7l9+hyzN45ZQYVoaDm4wJFmSMfVeIaK8cqge1gHb10DeDrhOKGDaLTM
+HWZ3xNYBvMH3oWB+GsXlenM6BcZOFsNJbESVE4qPLX4qKQPgFB8gVyR69LqvuudB
+9AOBrvU0BePIW5FbP5LpLBE8tUI/4aOoO3bbW3+uzCu2iG0o3ho=
+=YEj9
 -----END PGP SIGNATURE-----
