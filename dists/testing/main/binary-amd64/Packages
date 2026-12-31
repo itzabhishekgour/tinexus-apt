@@ -1,22 +1,4 @@
 Package: tinexus-apps
-Version: 0.1.0+20261229.879.g5d9562d
-Section: utils
-Priority: optional
-Architecture: amd64
-Depends: tinexus-desktop (= 0.1.0+20261229.879.g5d9562d), libqt6core6t64, libqt6gui6, libqt6qml6, libqt6quick6, libqt6network6, libqt6svg6, qt6-svg-plugins, qt6-image-formats-plugins, libqt6widgets6, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, libvterm0, libarchive13t64 | libarchive13, calamares, parted, e2fsprogs, dosfstools, squashfs-tools, rsync, efibootmgr, btrfs-progs, grub-efi-amd64-bin, grub-pc-bin
-Recommends: packagekit
-Maintainer: Abhishek Gour <abhishek@tinexus.in>
-Description: Tinexus Core User Applications
- Includes Settings UI, Activity Monitor, File Manager, About Profiler,
- Terminal Emulator, Text Editor, Photo Viewer, Calculator, and App Installer.
-Filename: pool/main/t/tinexus-apps/tinexus-apps_0.1.0+20261229.879.g5d9562d_amd64.deb
-Size: 2046130
-MD5sum: 599fd7c062b31a196ad938423f09de36
-SHA1: 3ee7c4150b3e1502811a29a50086d6f7d6948d19
-SHA256: 3ebe9aba69d65023079bf39e3d14249724c07af88b3d8bf52beae00b965414a8
-SHA512: d750c12699d15cfed483ffeadf6ccf8ab0c34bcd0f9c0211be2993df5aacec3812b39e864158edf90a09d0898bc17e73cf34ffbe736b55a239dab9eba32dafdd
-
-Package: tinexus-apps
 Version: 0.1.0+20261230.888.g386be38
 Section: utils
 Priority: optional
@@ -50,22 +32,22 @@ SHA1: d08ef74a9a869cfef74da078adc4355bf41646a5
 SHA256: 7b0b3a7bd59456083213d4489bddceacc0058854a359da87fac1f13c41aa48c8
 SHA512: 06e525da53a72defaf628d74547d27bf730e155cce150569865383a51b87257d6fb557288378509be7d67b0c46c6b656c3ca46daf951ceda48cb84ef7d0b8648
 
-Package: tinexus-archive-keyring
-Version: 0.1.0+20261229.879.g5d9562d
-Section: misc
+Package: tinexus-apps
+Version: 0.1.0+20261231.980.g9fc853f
+Section: utils
 Priority: optional
-Architecture: all
-Depends: apt, ca-certificates
+Architecture: amd64
+Depends: tinexus-desktop (= 0.1.0+20261231.980.g9fc853f), libqt6core6t64, libqt6gui6, libqt6qml6, libqt6quick6, libqt6network6, libqt6svg6, qt6-svg-plugins, qt6-image-formats-plugins, libqt6widgets6, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, libvterm0, libarchive13t64 | libarchive13, packagekit (>= 1.3.4-3ubuntu1), calamares, parted, e2fsprogs, dosfstools, squashfs-tools, rsync, efibootmgr, btrfs-progs, grub-efi-amd64-bin, grub-pc-bin
 Maintainer: Abhishek Gour <abhishek@tinexus.in>
-Description: Tinexus OS APT archive signing public key and source list
- Installs the Tinexus OS archive public signing key and default testing
- APT source configuration (apt.tinexus.in).
-Filename: pool/main/t/tinexus-archive-keyring/tinexus-archive-keyring_0.1.0+20261229.879.g5d9562d_all.deb
-Size: 16704
-MD5sum: 7e160eac6ee1b31f76017e88adf714a2
-SHA1: ee81e38076dcd535d15d666c6778d2173979a57d
-SHA256: 2ded6cc04c32f7e789bc19bdaa295f011538f43e5c26d2f5f1ea493fa1d1de3b
-SHA512: 8af7bd0b9c24edc3f1a5d573cbf34986b23ba0821e8049558282729ec8830f01e3fa6c62e3b88c20950e1cb3b372e3d96aec7a933358ad075e403354fc64cdc5
+Description: Tinexus Core User Applications
+ Includes Settings UI, Activity Monitor, File Manager, About Profiler,
+ Terminal Emulator, Text Editor, Photo Viewer, Calculator, and App Installer.
+Filename: pool/main/t/tinexus-apps/tinexus-apps_0.1.0+20261231.980.g9fc853f_amd64.deb
+Size: 2358388
+MD5sum: b61e488b71c42138426fdd2c8e6f43e6
+SHA1: 91134d7de874448d03b67ee1343bf6c1df510f07
+SHA256: a86e39de70c496a520599edf2dc3ab55ca208c9a2f1473d5912835cfce25f131
+SHA512: fdfedcaf4ea57cda09cf8a8fcee03c829e496821ebf7ff29f0b8186c41bff3286f7e1fdfbf3be016bca37c94c7ad7fd37bc605fae3d4a95d12156ef25619f736
 
 Package: tinexus-archive-keyring
 Version: 0.1.0+20261230.888.g386be38
@@ -101,23 +83,22 @@ SHA1: 4291cf3f892044379eadef8afc9443163750ea7a
 SHA256: da951d594ab0615e20b94c1258c35f82aa86a9941f877b33081f2aff53547df7
 SHA512: 5c2c4c0d783e5c4b2894af45b705d0bbaf0e688c7077803f34242b0bff65d6788aecf6514ab24e4e24a77aeb6b265ebede5d6d89863e491bc3d71233083eb8bf
 
-Package: tinexus-compositor
-Version: 0.1.0+20261229.879.g5d9562d
-Section: x11
-Priority: required
-Architecture: amd64
-Depends: tinexus-core (= 0.1.0+20261229.879.g5d9562d), libwayland-server0, libxkbcommon0, libpixman-1-0, libinput10, libseat1, libegl-mesa0, libgbm1, libwlroots-0.19, libliftoff0, libxcb-errors0, libxcb-ewmh2, libxcb-icccm4, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, pipewire, pipewire-pulse, pipewire-alsa, pulseaudio-utils, libasound2-plugins, grim, slurp, wl-clipboard, xwayland, plymouth, plymouth-label
-Breaks: tinexus-desktop (<< 0.1.0+0~)
-Replaces: tinexus-desktop (<< 0.1.0+0~)
+Package: tinexus-archive-keyring
+Version: 0.1.0+20261231.980.g9fc853f
+Section: misc
+Priority: optional
+Architecture: all
+Depends: apt, ca-certificates
 Maintainer: Abhishek Gour <abhishek@tinexus.in>
-Description: Tinexus Wayland Compositor (wlroots based)
- Provides tinexus-comp compositor, hardware probe tools, and early splash.
-Filename: pool/main/t/tinexus-compositor/tinexus-compositor_0.1.0+20261229.879.g5d9562d_amd64.deb
-Size: 802570
-MD5sum: 1486f279bbd5ffaf30b2e5c147edb763
-SHA1: cd61788d06b7128203d7c02d04d3cb0f880153f1
-SHA256: 016f4a0bd185718073bb53eb5b0abb93ad2876791a3ad94e15606cdb10f7fa58
-SHA512: 99d7355f1dd7d304d005f14b95445367280994ee5af3d297dd2476a8e7e9825cfe3f11e43a161a40e1398b36902ae42850d02293d65fe5edc1b09b004998afc5
+Description: Tinexus OS APT archive signing public key and source list
+ Installs the Tinexus OS archive public signing key and default testing
+ APT source configuration (apt.tinexus.in).
+Filename: pool/main/t/tinexus-archive-keyring/tinexus-archive-keyring_0.1.0+20261231.980.g9fc853f_all.deb
+Size: 16702
+MD5sum: 145b49d26888ac37f9eae2ea95d3dc46
+SHA1: 590755c9902da69984a934c719e0306b11dd9f2a
+SHA256: 1796c5696f773932306872fb328016fc33a4ab85edf5c4d1abb3891f95a2ab91
+SHA512: 5b517a3d1e9668994d6fd1a87044312d1b49a1dce795670f363261feaf0ebd57abc7188b3b78325c91fe0015768432da464b34e70f168eb0f76f211176e6a3cc
 
 Package: tinexus-compositor
 Version: 0.1.0+20261230.888.g386be38
@@ -155,25 +136,23 @@ SHA1: 61d8d79515b7f45e7452b8bd02abd5a8c3d66545
 SHA256: 71afb062231e0d56c5a1ccdcf660fb6933c473135f5223d7573e49b19a5b5bb8
 SHA512: c1c8a2aa723b0aae8d3d3f187d2dfa4508f36d0181db80c57307f4ca422d08774258977a0e916f91c603aa916d3d6d85bbbe4e0e7c0a74fe088bf063471dee03
 
-Package: tinexus-core
-Version: 0.1.0+20261229.879.g5d9562d
-Section: base
+Package: tinexus-compositor
+Version: 0.1.0+20261231.980.g9fc853f
+Section: x11
 Priority: required
 Architecture: amd64
-Depends: dbus, udev, kmod, alsa-utils, apparmor, libc6 (>= 2.38), libsystemd0, libudev1, libssl3t64
+Depends: tinexus-core (= 0.1.0+20261231.980.g9fc853f), libwayland-server0, libxkbcommon0, libpixman-1-0, libinput10, libseat1, libegl-mesa0, libgbm1, libwlroots-0.19, libliftoff0, libxcb-errors0, libxcb-ewmh2, libxcb-icccm4, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, pipewire, pipewire-pulse, pipewire-alsa, pulseaudio-utils, libasound2-plugins, grim, slurp, wl-clipboard, xwayland, plymouth, plymouth-label
 Breaks: tinexus-desktop (<< 0.1.0+0~)
 Replaces: tinexus-desktop (<< 0.1.0+0~)
 Maintainer: Abhishek Gour <abhishek@tinexus.in>
-Description: Tinexus Platform Core Supervisor and IPC Broker
- Provides PID 1 runtime manager (tinexus-serviced), central IPC broker
- (tinexus-ipcd), desktop session supervisor (tinexus-session), and core
- shared libraries.
-Filename: pool/main/t/tinexus-core/tinexus-core_0.1.0+20261229.879.g5d9562d_amd64.deb
-Size: 8369150
-MD5sum: cc64c2c7c09beecf819490bfdc8e9694
-SHA1: ea9621ff4fab5e3fa8dbb6bfd96434e7f5494bf8
-SHA256: adb8635da09ec4135d60ff95c2e8dfa4b4593056b3bdc30a8eaed155b7bd992c
-SHA512: a3de9e1ef4c54fc6630a6ce773cea2bc50c5c270a1caad16b55f0c5bdd9ebaa4735c5ce91c754140acbb5d7a03a61bf51678e5fbe711cdb429aae497f132e1cc
+Description: Tinexus Wayland Compositor (wlroots based)
+ Provides tinexus-comp compositor, hardware probe tools, and early splash.
+Filename: pool/main/t/tinexus-compositor/tinexus-compositor_0.1.0+20261231.980.g9fc853f_amd64.deb
+Size: 839234
+MD5sum: 897e23a49451f1acbb980ec7f015e2f6
+SHA1: b58439fd5fdb9aabedad8165182ae56bed1e3647
+SHA256: c3009a3e5825903bf8cc94fd900b7441faf834932d15e1d066bdda9cbc2acf56
+SHA512: f32fccb383e626c41d7b55005ebcacef7431cbd3339d45f7eaedd6b0c6f54225c210df414ef2657af7674e3b5938e908828939010a90ef624b824bb10c47c3ad
 
 Package: tinexus-core
 Version: 0.1.0+20261230.888.g386be38
@@ -215,28 +194,25 @@ SHA1: 0b824e39077fbd1595e860bad1f51c902be54101
 SHA256: a49523b31fab0b0a2c4ede1fccd9782b4f758c9295cf21bcdca35af1bd40fd8c
 SHA512: 042eefab7db7da68cd00b1a1bdd5a2d2fddb44a5d808a53f8f20b664062f530607d71bd0daed11b434741754de89cdbba60a9d336999e4218254006c781518ef
 
-Package: tinexus-desktop
-Version: 0.1.0+20261229.879.g5d9562d
-Section: x11
+Package: tinexus-core
+Version: 0.1.0+20261231.980.g9fc853f
+Section: base
 Priority: required
 Architecture: amd64
-Depends: tinexus-core (= 0.1.0+20261229.879.g5d9562d), tinexus-compositor (= 0.1.0+20261229.879.g5d9562d), qt6-wayland, qtwayland5, qt5ct, libqt6core6t64, libqt6gui6, libqt6qml6, libqt6quick6, libqt6dbus6, libqt6network6, libqt6svg6, qt6-svg-plugins, qt6-image-formats-plugins, libqt6widgets6, libpolkit-qt6-1-1, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, liblayershellqtinterface6, layer-shell-qt, libpam0g, foot, fonts-dejavu-core, fonts-noto-cjk
+Depends: dbus, udev, kmod, alsa-utils, apparmor, libnss-myhostname, libc6 (>= 2.38), libsystemd0, libudev1, libssl3t64
+Breaks: tinexus-desktop (<< 0.1.0+0~)
+Replaces: tinexus-desktop (<< 0.1.0+0~)
 Maintainer: Abhishek Gour <abhishek@tinexus.in>
-Description: Tinexus Shell, Dock, Launcher, Lock, and Wallpaper Environment
- Provides the Qt6/QML desktop shell components:
-  - tinexus-shell: AuraStatusCapsule top bar, notification center, control center
-  - tinexus-dock: floating application dock
-  - tinexus-launcher: Ctrl+K command palette
-  - tinexus-lock: PAM-authenticated layer-shell lock screen
-  - tinexus-notifications: org.freedesktop.Notifications daemon
-  - tinexus-clipd: Wayland wlr-data-control clipboard persistence daemon
-  - tinexus-wallpaper: wallpaper renderer and dynamic solar schedule
-Filename: pool/main/t/tinexus-desktop/tinexus-desktop_0.1.0+20261229.879.g5d9562d_amd64.deb
-Size: 33857016
-MD5sum: 37ed5fded8a879bda236358404fe0b7a
-SHA1: d6ece0f8db49966408fa317d998795cba33bd891
-SHA256: 42a66e854662e683f1f81d6847f2e81d1ce4b9a4c912626c4e525eb49a586d2a
-SHA512: 053e536a683fee75796b554fb1fc6b5aef451f0f534de5202f7191c0667f0bbe35d1523dbb0544bf49d336abbd0a9f508224c78a00e7e0407d0b7866a0a43a4c
+Description: Tinexus Platform Core Supervisor and IPC Broker
+ Provides PID 1 runtime manager (tinexus-serviced), central IPC broker
+ (tinexus-ipcd), desktop session supervisor (tinexus-session), and core
+ shared libraries.
+Filename: pool/main/t/tinexus-core/tinexus-core_0.1.0+20261231.980.g9fc853f_amd64.deb
+Size: 8379934
+MD5sum: 5320a71c6765cdfb8d52953458a02af9
+SHA1: 689a06029fa0c7783d5c7ae7a99bf5a217c7f1af
+SHA256: 33bb6276d80ad90894cc27d1cdf1d5fe60eff67a8d5f89b8cf2090265b38a03a
+SHA512: 21ea1eca8e3111343da8b7c25e1054ec6cbb416e18d4a8c3213a01c5e0188f2981463cedbbc51fecb0eceeff1856719f5cc760d9a8ba3abe4cd58c212ff436b6
 
 Package: tinexus-desktop
 Version: 0.1.0+20261230.888.g386be38
@@ -283,4 +259,27 @@ MD5sum: e967df735b44b8e9b0fe3b8b22803c56
 SHA1: db0bca0a68981e7a86e09d4e0120cfa936f55132
 SHA256: 9fade49598b4fa9c2fa2c2a5114e71f904099e183ae440868b38bb91380e2aea
 SHA512: e603dc0c1bc073bcc6b2fd7c12af535a166aeab3cf180f91b7abfdc0e72ce5c6dd9ecb24a3803a6f94c226c6da29a279f12f4bdae4afdec4e3e4a14d194c4679
+
+Package: tinexus-desktop
+Version: 0.1.0+20261231.980.g9fc853f
+Section: x11
+Priority: required
+Architecture: amd64
+Depends: tinexus-core (= 0.1.0+20261231.980.g9fc853f), tinexus-compositor (= 0.1.0+20261231.980.g9fc853f), qt6-wayland, qtwayland5, qt5ct, libqt6core6t64, libqt6gui6, libqt6qml6, libqt6quick6, libqt6dbus6, libqt6network6, libqt6svg6, qt6-svg-plugins, qt6-image-formats-plugins, libqt6widgets6, libpolkit-qt6-1-1, qml6-module-qtcore, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-effects, qml6-module-qtquick-window, qml6-module-qtquick-shapes, liblayershellqtinterface6, layer-shell-qt, libpam0g, foot, fonts-dejavu-core, fonts-noto-cjk
+Maintainer: Abhishek Gour <abhishek@tinexus.in>
+Description: Tinexus Shell, Dock, Launcher, Lock, and Wallpaper Environment
+ Provides the Qt6/QML desktop shell components:
+  - tinexus-shell: AuraStatusCapsule top bar, notification center, control center
+  - tinexus-dock: floating application dock
+  - tinexus-launcher: Ctrl+K command palette
+  - tinexus-lock: PAM-authenticated layer-shell lock screen
+  - tinexus-notifications: org.freedesktop.Notifications daemon
+  - tinexus-clipd: Wayland wlr-data-control clipboard persistence daemon
+  - tinexus-wallpaper: wallpaper renderer and dynamic solar schedule
+Filename: pool/main/t/tinexus-desktop/tinexus-desktop_0.1.0+20261231.980.g9fc853f_amd64.deb
+Size: 33891236
+MD5sum: 4113ff39bb0069d04bceb4148153f919
+SHA1: 3d3ce8596d4c28efc362555b304ce73131d1a67e
+SHA256: b9ef0a864872e88035494febe04c764e6f73340f67c52c5800634517e455bb57
+SHA512: fb4d8ea6dbcc695b760f84b59f05d3292e72e85ae27090e4838297eb74b77b19f4b958dc0d94e67f052e8310f8fb13ba22625522216f039fa565f799663783a9
 
