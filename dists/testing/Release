@@ -2,19 +2,19 @@ Origin: Tinexus
 Label: Tinexus OS
 Suite: testing
 Codename: testing
-Date: Wed, 30 Dec 2026 12:25:02 GMT
+Date: Thu, 31 Dec 2026 12:25:59 GMT
 Architectures: amd64
 Components: main
 Description: Tinexus OS testing APT Repository
 MD5Sum:
- 1fb7dafef33cdd2ae1c8d0b028f7b7e4            17970 main/binary-amd64/Packages
- 42a536e96e8df194f4adcaa2e6fb6747             4550 main/binary-amd64/Packages.gz
+ 1a6a0bedb0433c05264c2d784e1e1fc4            17998 main/binary-amd64/Packages
+ 6d8992b4983b2bb923726f32186c356f             4574 main/binary-amd64/Packages.gz
 SHA1:
- 4ea6b2450567ce84ba04dbf59199c4be115b4171            17970 main/binary-amd64/Packages
- 823d57fbf397d72efbc1a1f21fc1eb7c6336c96f             4550 main/binary-amd64/Packages.gz
+ 2eac56a224b67896e4f472d4ea4b4e9d12a738e5            17998 main/binary-amd64/Packages
+ 015af791766a8272cb8e202a4e46f13cad814d84             4574 main/binary-amd64/Packages.gz
 SHA256:
- f565b9f1907f217c6ea2ad2d473ce072a985f0d06c5bde1cdcc6c529c8b99be7            17970 main/binary-amd64/Packages
- 4f9664ac58c2195e21d035425312d00e1c9d0f3c7141c4bb63bfd7e66e66f721             4550 main/binary-amd64/Packages.gz
+ 4c8c99d377897e67c04cfcd9da07e1cd6f0434d2bd6eee63fa3e0059ea71a19e            17998 main/binary-amd64/Packages
+ 96b80d2293679764f342789e8edf142e2dc6e340486efbf058a58060202b13c1             4574 main/binary-amd64/Packages.gz
 SHA512:
- 482d8391c6cedfaa208d068187a0cb401fbd59cc3c83df5e43afa9644d6715671d6d7a09ab08e4f9e86637bc8a519c33f4deb5a8d4038e3dcbb16586d25b2837            17970 main/binary-amd64/Packages
- 7d0852d72214f8a783dda4e95f747f06391f7591c0ddb4dd4f4868422a0fe8cde916c65e90e38280e4adf5b75afcbc5a0cc6298c22a11634cd2d4676573c066f             4550 main/binary-amd64/Packages.gz
+ 950229d28c9775e3d119ca4455c8bfe17c362ed1100e1497ae0e820d543056a719834b3fb58f0a1244f30fe4d5bcc05f937fd9fdc61badc629360edc796f842b            17998 main/binary-amd64/Packages
+ ba637fac3562451750802045e4e4022211ce6d38d985b7e5dbafeb6e733e48c20d4ac3f1c99341bb1c398f35c96cf6e1e1dc0a498dcdde4ce0688d125bc91a78             4574 main/binary-amd64/Packages.gz
